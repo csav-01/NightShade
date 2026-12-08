@@ -1,0 +1,12 @@
+.venv/
+.venv-stale-*/
+.buildenv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+NightSight.spec
+NightSight Launcher.exe
+data/
+portable.flag
+*.log
